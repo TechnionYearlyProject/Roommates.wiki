@@ -1,4 +1,4 @@
-we decided on the intial teams that will work and investigate each layer of the project:
+We decided on the initial teams that will work and investigate each layer of the project:
 - **UI** - Omri, Idan
 - **Controller** - Daniel, Alon
 - **Database** - Chanan, Or
