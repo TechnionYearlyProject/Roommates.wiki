@@ -1,4 +1,3 @@
-## Weekly Meeting Minutes 6.11.17
 we decided on the intial teams that will work and investigate each layer of the project:
 - **UI** - Omri, Idan
 - **Controller** - Daniel, Alon
