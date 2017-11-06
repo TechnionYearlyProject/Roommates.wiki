@@ -3,7 +3,7 @@ we decided on the intial teams that will work and investigate each layer of the 
 - **UI** - Omri, Idan
 - **Controller** - Daniel, Alon
 - **Database** - Chanan, Or
-# TODOS:
+### TODOS:
 - **UI**:
 1. decide on interface, taking to consideration: components, functionality & looks.
 2. reseach and make a guide on Bootstrap.
@@ -21,12 +21,12 @@ we decided on the intial teams that will work and investigate each layer of the 
 3. how should it be queried.
 4. examine storage services. options: Amazon micro instance.
 
-# FUTURE TODO:
+### FUTURE TODO:
 1. logger interface.
 2. decide on better logger.
 3. integrate logger with statsD, and Graphic site.
 
-# Additionals
+### Additionals
 - Adi sent a guide on Vue.js.
 - Adi will send a guide on bootstrap.
 - logger can assist in locating failures, measuring times etc.
