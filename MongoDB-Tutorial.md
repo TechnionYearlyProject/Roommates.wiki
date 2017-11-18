@@ -8,4 +8,5 @@ Querying
 Etc
 
 The tutorial is attached as a pdf file (the version attached here is the first one and it will be updated during the work):
-[MongoDB Tutorial.pdf](https://github.com/TechnionYearlyProject/Roommates/files/1462328/MongoDB.Tutorial.pdf)
+
+**[MongoDB Tutorial.pdf](https://github.com/TechnionYearlyProject/Roommates/files/1462328/MongoDB.Tutorial.pdf)**
