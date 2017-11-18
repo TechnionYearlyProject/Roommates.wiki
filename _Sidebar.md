@@ -5,4 +5,4 @@
 
 ### Our Guides
 - [Introduction to MongoDB](https://github.com/TechnionYearlyProject/Roommates/wiki/Introduction-to-MongoDB)
-- [[Introduction to ElasticSearch](https://github.com/TechnionYearlyProject/Roommates/wiki/Introduction-to-ElasticSearch)
+- [Introduction to ElasticSearch](https://github.com/TechnionYearlyProject/Roommates/wiki/Introduction-to-ElasticSearch)
