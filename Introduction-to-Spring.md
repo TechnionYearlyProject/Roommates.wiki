@@ -1,5 +1,6 @@
 made by @alonttal
-### Hello.
+# Introduction to Spring
+Hello.
 I hope you will find this guide useful. Please let me know if you see any unclear wording or mistakes. #24
 
 .
