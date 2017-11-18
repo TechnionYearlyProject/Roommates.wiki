@@ -1,3 +1,4 @@
+Guide made by @alonttal
 ## **Introduction to MongoDB**
 ### **Why MongoDB?**
 -	Open-source _**document database**_ and leading NoSQL database.
