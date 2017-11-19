@@ -1,5 +1,5 @@
 made by @alonttal
-## **Introduction to MongoDB**
+#
 ### **Why MongoDB?**
 -	Open-source _**document database**_ and leading NoSQL database.
 document database is a database designed to store data in a semi-structure format, typically in JSON or XML. In MongoDB, the information is stored in JSON format.
