@@ -8,6 +8,6 @@
 - [Introduction to ElasticSearch](https://github.com/TechnionYearlyProject/Roommates/wiki/Introduction-to-ElasticSearch)
 - [Introduction to Spring](https://github.com/TechnionYearlyProject/Roommates/wiki/Introduction-to-Spring)
 - [MongoDB Tutorial](https://github.com/TechnionYearlyProject/Roommates/wiki/MongoDB-Tutorial)
-- [Introduction to Bootstrap](https://github.com/TechnionYearlyProject/Roommates/files/1484933/Introduction.to.Bootstrap.docx)
+- [Introduction to Bootstrap](https://github.com/TechnionYearlyProject/Roommates/wiki/Introduction-to-Bootstrap)
 - [Introduction to Amazon S3](https://github.com/TechnionYearlyProject/Roommates/files/1485025/Brief.into.to.Amazon.S3.pdf)
 - [Introduction to Vue](https://github.com/TechnionYearlyProject/Roommates/wiki/Introduction-to-Vue)
