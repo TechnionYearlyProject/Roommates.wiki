@@ -1,3 +1,5 @@
+made by @idanyadgar 
+#
 # Intro
 Vue is a progressive framework for building UI. It is component oriented and uses templates in order to create and view layer of the application.
 Vue, like other frameworks (like Angular) adds more power to the HTML and allows us to write more declarative code which is generated, by Vue, to a valid HTML code that browsers understand.
