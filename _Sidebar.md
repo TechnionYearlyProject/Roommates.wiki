@@ -12,3 +12,4 @@
 - [Introduction to Bootstrap](https://github.com/TechnionYearlyProject/Roommates/wiki/Introduction-to-Bootstrap)
 - [Introduction to Amazon S3](https://github.com/TechnionYearlyProject/Roommates/wiki/Brief-intro-to-Amazon-S3)
 - [Introduction to Vue.js](https://github.com/TechnionYearlyProject/Roommates/wiki/Introduction-to-Vue)
+- [RESTful API Tutorial](https://github.com/TechnionYearlyProject/Roommates/wiki/RESTful-API-Tutorial)
