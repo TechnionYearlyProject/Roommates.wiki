@@ -8,7 +8,7 @@
 
 # Open issues and AIs for next week:
 
-- All team members - Test plan - create a test plan for the project (based on the course template).
+- Omri - Test plan - create a test plan for the project (based on the course template).
 - Idan & Omri - UI tasks - defining the components of the front-end and start writing them. 
 - Chanan - DB tasks - writing DB communicator class.
 - Alon & Or - Back-end tasks - defining the components of the back-end and start writing them. 
