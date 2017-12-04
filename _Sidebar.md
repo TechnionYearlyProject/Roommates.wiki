@@ -14,6 +14,9 @@
 - [Introduction to Vue.js](https://github.com/TechnionYearlyProject/Roommates/wiki/Introduction-to-Vue)
 - [RESTful API Tutorial](https://github.com/TechnionYearlyProject/Roommates/wiki/RESTful-API-Tutorial)
 
+### Documents
+-[HLD](https://github.com/TechnionYearlyProject/Roommates/wiki/HLD)
+
 ### Weekly Meetings
 - [#1](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-Minutes-30.10.2017)
 - [#2](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-Minutes-6.11.17)
