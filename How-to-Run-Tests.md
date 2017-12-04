@@ -1,4 +1,4 @@
-created By Alon
+created By @alonttal
 #
 did some research regarding testing.
 It seems to be simplier than i thought. Below I will show some simple example i made.
