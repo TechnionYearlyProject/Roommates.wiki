@@ -5,3 +5,5 @@ Form links:
 - [Registration Form Properties #65](https://github.com/TechnionYearlyProject/Roommates/issues/65)
 - [Login Form properties #68](https://github.com/TechnionYearlyProject/Roommates/issues/68)
 - [Add apartment Form properties #85](https://github.com/TechnionYearlyProject/Roommates/issues/85)
+- [Update user Form properties #99](https://github.com/TechnionYearlyProject/Roommates/issues/99)
+- [Update apartment route #105](https://github.com/TechnionYearlyProject/Roommates/issues/105)
