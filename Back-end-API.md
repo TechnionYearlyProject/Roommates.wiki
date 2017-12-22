@@ -5,6 +5,7 @@ routes:
 - [Registration Form #65](https://github.com/TechnionYearlyProject/Roommates/issues/65)
 - [Login Form #68](https://github.com/TechnionYearlyProject/Roommates/issues/68)
 - [Add Apartment Form #85](https://github.com/TechnionYearlyProject/Roommates/issues/85)
+- [Get User By ID Form #89](https://github.com/TechnionYearlyProject/Roommates/issues/89)
 - [Update User Form (self) #99](https://github.com/TechnionYearlyProject/Roommates/issues/99)
 - [Get Connected User Form (self) #101](https://github.com/TechnionYearlyProject/Roommates/issues/101)
 - [Update Apartment From #105](https://github.com/TechnionYearlyProject/Roommates/issues/105)
