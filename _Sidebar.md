@@ -27,3 +27,4 @@
 - [#4](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-Minutes-20.11.17)
 - [#5](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-Minutes-27.11.17)
 - [#6](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-Minutes-11.12.17)
+- [#7](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-Minutes-1.1.2018)
