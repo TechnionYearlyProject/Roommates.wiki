@@ -1,8 +1,10 @@
 This week we are going to work on the front end. It is very important that we move forward faster.
 missions are due this week's Friday!
+
 1. 
 Use the template for uniform design.
 Use Ajax for HTTP requests.
+
 2. 
 Main Page - Omri & Idan:
 - pagination.
