@@ -3,6 +3,7 @@
 - [Connecting to Heroku](https://github.com/TechnionYearlyProject/Roommates/wiki/Connecting-to-Heroku)
 - [How to Run Tests](https://github.com/TechnionYearlyProject/Roommates/wiki/How-to-Run-Tests)
 - [DB Server Setup Procedure](https://github.com/TechnionYearlyProject/Roommates/wiki/DB-Server-Setup-Procedure)
+- [Developer Guide](https://github.com/TechnionYearlyProject/Roommates/wiki/Developer-Guide)
 
 ### Other Guides
 - [Introduction to MongoDB](https://github.com/TechnionYearlyProject/Roommates/wiki/Introduction-to-MongoDB)
