@@ -1,0 +1,57 @@
+Welcome aboard!
+
+## Prerequisites
+1. Node.js.
+2. Mongodb.
+3. Git client.
+4. Github account.
+
+## First Steps
+The first step is pulling the source files of the project from our git repository: https://github.com/TechnionYearlyProject/Roommates
+
+After pulling files, you need to download dependencies (such as Express) by running:
+npm install
+inside the following directories (some dependencies are for the back-end and some for the front-end):
+1. Project main directory.
+2. Views directory.
+
+## Working on the Back-end
+1. You can run the backend by the following command: npm run start
+2. You can run the unit tests by the following command: npm test
+
+### Writing Unit Tests
+Unit tests are part of our definition of done. 
+All the tests file are located at the "tests" directory and organized in the same file structure as the modules they are testing. E.g a test file for the module "services/geolocation.js" will be saved here: "tests/services/geolocation.test.js". The notation of the name is: [name_of_the_module].test.js. The name must include the suffix ".test.js" since our tests engine recognizes the test files by this way.
+
+Each push is going to pass through:
+1. TravisCI
+2. Codecov
+
+## Working on the Front-end
+All front-end files are located in the Views directory.
+1. Images and other static assets have to be added to the "static" directory.
+2. Components have to be added to the src/components directory.
+3. Pages have to be added to the src/pages directory.
+
+## Deployment
+The web is hosted in Heroku service. 
+
+Site url: https://powerful-tundra-42649.herokuapp.com/
+
+Heroku deployment instructions:
+Download heroku cli.
+
+Login to heroku from project directory using:
+heroku login
+username: roommatesyearlyproject@gmail.com
+password: ***********
+
+Add remote to local reposiroty:
+heroku git:remote -a powerful-tundra-42649
+
+Commit changes:
+git add .
+git commit -m "..."
+
+Push to heroku:
+git push heroku master
