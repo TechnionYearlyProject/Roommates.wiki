@@ -50,7 +50,7 @@ The web is hosted in Heroku service.
 
 Site url: https://powerful-tundra-42649.herokuapp.com/
 
-Heroku deployment instructions:
+Heroku deployment instructions:  
 Download heroku cli from: [https://devcenter.heroku.com/articles/heroku-cli](https://devcenter.heroku.com/articles/heroku-cli)
 
 Login to heroku from project directory using:  
