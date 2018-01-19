@@ -50,8 +50,8 @@ Site url: https://powerful-tundra-42649.herokuapp.com/
 Heroku deployment instructions:
 Download heroku cli.
 
-Login to heroku from project directory using:
-heroku login (contact us to get the password)
+Login to heroku from project directory using:  
+heroku login (contact us to get the password)  
 username: roommatesyearlyproject@gmail.com  
 password: ***********  
 
