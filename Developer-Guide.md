@@ -52,15 +52,15 @@ Download heroku cli.
 
 Login to heroku from project directory using:
 heroku login (contact us to get the password)
-username: roommatesyearlyproject@gmail.com
-password: ***********
+username: roommatesyearlyproject@gmail.com  
+password: ***********  
 
-Add remote to local reposiroty:
-heroku git:remote -a powerful-tundra-42649
+Add remote to local reposiroty:  
+`heroku git:remote -a powerful-tundra-42649`
 
 Commit changes:
-git add .
-git commit -m "..."
+`git add .  `
+`git commit -m "..."`  
 
 Push to heroku:
 git push heroku master
