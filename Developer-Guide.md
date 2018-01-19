@@ -2,7 +2,7 @@ Welcome aboard!
 
 ## Prerequisites
 1. Node.js.
-2. Mongodb.
+2. Mongodb (version 3.4).
 3. Git client.
 4. Github account.
 
@@ -16,8 +16,10 @@ inside the following directories (some dependencies are for the back-end and som
 2. Views directory.
 
 ## Working on the Back-end
-1. You can run the backend by the following command: npm run start
-2. You can run the unit tests by the following command: npm test
+1. You can run the backend by the following command: `npm start`
+2. You also have to run the DB by running: `/path/to/mongod --dbpath path/to/local/db`  
+mongod is located where you've installed mongodb and --dbpath is any location on your HD where you decide to save the db records.
+3. You can run the unit tests by the following command: `npm test`
 
 ### Writing Unit Tests
 Unit tests are part of our definition of done. 
@@ -42,7 +44,7 @@ Heroku deployment instructions:
 Download heroku cli.
 
 Login to heroku from project directory using:
-heroku login
+heroku login (contact us to get the password)
 username: roommatesyearlyproject@gmail.com
 password: ***********
 
@@ -55,3 +57,5 @@ git commit -m "..."
 
 Push to heroku:
 git push heroku master
+
+for any further questions, please contact us.
