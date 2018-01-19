@@ -1,4 +1,5 @@
 created by @OrAbramovich.
+edited by @alonttal
 # 
 
 Welcome aboard!
@@ -37,6 +38,9 @@ All front-end files are located in the Views directory.
 1. Images and other static assets have to be added to the "static" directory.
 2. Components have to be added to the src/components directory.
 3. Pages have to be added to the src/pages directory.
+
+- Run the front-end from the views directory, located in the project's root directory, by running: `npm run dev`  
+After that you will be able to access the UI through [http://localhost:8080](http://localhost:8080)
 
 ## Deployment
 The web is hosted in Heroku service. 
