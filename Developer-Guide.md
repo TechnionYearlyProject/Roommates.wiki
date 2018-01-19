@@ -58,11 +58,11 @@ password: ***********
 Add remote to local reposiroty:  
 `heroku git:remote -a powerful-tundra-42649`
 
-Commit changes:
-`git add .  `
+Commit changes:  
+`git add .  `  
 `git commit -m "..."`  
 
-Push to heroku:
-git push heroku master
+Push to heroku:  
+`git push heroku master`
 
 for any further questions, please contact us.
