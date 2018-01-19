@@ -42,6 +42,9 @@ All front-end files are located in the Views directory.
 - Run the front-end from the views directory, located in the project's root directory, by running: `npm run dev`  
 After that you will be able to access the UI through: [http://localhost:8080](http://localhost:8080)
 
+## Documentation
+All the project documentations can be found on GitHub Wiki in a the right panel, conveniently organized by subjects.
+
 ## Deployment
 The web is hosted in Heroku service. 
 
