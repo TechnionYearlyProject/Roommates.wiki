@@ -22,7 +22,7 @@
 - [Sprint 1 Presentation](https://github.com/TechnionYearlyProject/Roommates/issues/113)
 - [Sprint 2 Presentation](https://github.com/TechnionYearlyProject/Roommates/issues/161)
 
-### Weekly Meetings
+### Weekly Meetings - Semester A
 - [#1](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-Minutes-30.10.2017)
 - [#2](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-Minutes-6.11.17)
 - [#3](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-Minutes-13.11.17)
@@ -31,3 +31,5 @@
 - [#6](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-Minutes-11.12.17)
 - [#7](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-Minutes-1.1.2018)
 - [#8](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-Minutes-15.1.2018)
+
+### Weekly Meetings - Semester B
