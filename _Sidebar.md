@@ -24,6 +24,7 @@
 
 ### Features
 - [Notifications System](https://github.com/TechnionYearlyProject/Roommates/wiki/Notifications-System)
+- [Loctaion review](https://github.com/TechnionYearlyProject/Roommates/wiki/location-review-feature)
 ### Weekly Meetings 
 ### Semester A
 - [#1](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-Minutes-30.10.2017)
