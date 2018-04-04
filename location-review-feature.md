@@ -1,103 +1,60 @@
-# מידע לגבי אזור של דירה
+# Design Location review feature:
 
-## •	הבעיה:
-
-אדם המחפש דירה להשכרה מעוניין לדעת על האזור שבו יתגורר במשך תקופת הלימודים, אזורי בילוי ופנאי (מסעדות, ברים ובתי קולנוע), אזורי קניות (קניונים ומרכזי מסחר רגילים) וחוות דעת כללית על האזור.
-אנו מחפשים דרך לקבל את המידע הזה.
-
-## •	פרמטרים עבור הפתרון:
-
-1)	תחזוקה פשוטה – לא יהיה צורך לתחזק את מאגר המידע, בעדיפות לייבוא המידע ממקור חיצוני אמין (out-sourcing).
-
-2)	שימוש פשוט – API יעיל.
-
-3)	חוות דעת עדכניות ואמינות המשקפות את המציאות לאורך זמן.
-
-4)	חוות דעת בלתי תלויות – לא נרצה שבעלי עניין יוכלו לנצל את הפיצ'ר לרעה כגון בעל דירה שישנה את חוות הדעת לחיובית יותר באזור שלו למרות שאינה משקפת את המציאות או שינוי חוות דעת של אזור אחר לרעה יותר.
-
-## •	הפתרונות:
-
-### 1)	מסד נותנים פרטי:
-	פירוט: 
-
-תחזוקת מסד נתונים עצמאי המאחסן בתוכו מידע עבור כל אזור שצוות, המוקצה במיוחד עבורו, יתחזק ויעדכן בעזרת מחקרים ואמצעי דירוג רשמיים (כגון דירוג מדלן).
-
-הצוות יספק API עבור שימוש בBack-end וייקרא בכל צפייה במידע כדי לשמור על טריו המידע.
-
-	יתרונות:
-
-•	בעלי עניין חיצוניים לא יוכלו לשנות את המידע באופן ישיר.
-
-•	מקור פוטנציאלי להכנסה. בעלי עניין יוכלו לשלם עבור הכנסת מידע לחוות הדעת כגון פרסום עסקיהם בצורה בולטת יותר.
-
-•	API לפי ביקוש המפתחים, יהיה גמיש יותר.
-
-	חסרונות:
-
-•	הפתרון מצריך משאבים יקרים (צוות המתחזק את המידע, תשלום עבור תחזוקת מסד נתונים כללית).
-
-•	מציאת מקורות מידע אמין המעדכנים באופן שוטף.
-
-### 2)	חוכמת המונים:
-	פירוט:
-
-הקמת אתר בסיסי עבור מתן חוות דעת על ידי הציבור הרחב. המידע מתבסס על ניסיון האנשים ולא רק על מחקרים.
-המידע יישמר במסד נתונים ייעודי בעזרת טכנולוגיות קיימות נייצר חוות דעת מתוך המכלול עבור כל אזור.
-קיימת ההנחה שמידע רב יהווה איזון לחוות דעת של בעלי עניין.
-
-	יתרונות:
-
-•	אין צורך בחיפוש אחר המידע.
-
-•	מידע במתעדכן באופן שוטף.
+## The problem:
+when a person is looking for an apartment to rent, he needs to know some basic information a bout the area in which he is planing to live in or looking to live in, such as supermarkets, shoping centers and place to hang.
+we are looking for way to get this information for the renters.
 
 
-•	מסד הנתונים יכול להוות מקור אמין לעוד פרויקטים ומוצרים ויכול להוות מקור הכנסה או פרסום לפרויקט שלנו.
+## what we are looking for in a solution:
+1. easy maintenances of the information and database, preferably out source the feature.
+2. easy to use API - maybe a flexable API.
+3. we need the information to be fresh.
+4. we want the information to be unbaist and reliable.  the information needs to be truthfull and a good projection of reality.
 
-	חסרונות:
+## the solutions:
+### 1. in sourcing:
+maintaing our own database with information we collect ourselfs from credible source such as the Madlen rating in Israel.
+we could use the Azure tools to create this database and get the information using it's API.
+we would need to keep updating our information through the years constantly.
 
-•	תשלום עבור תחזוקת מסד נתונים.
+ #### Pros:
+    * the information would be credible, all changes will originate from us and not from outside parties.
+    * we can use the feature to create revenue by adding and We want to emphasize some information about certain business.
+    * we can create our own API that will be more flexible to our needs.
+####  Cons:
+    * high maintenances. we would have to allocate resources for this feature such as money, 
+      people and hours if not days of work to update the database pearodicly.
+    * this solution is not scalable in our current state of a yearly project.
 
-•	קיימת אפשרות שבעלי עניין ישפיעו על חוות הדעת המתגבשת מתוך המידע.
+### 2. out sourcing:
+we can find an external source such as Google and use it's API from Google Maps to obatin the information
+Google "Place" API will get us information about facilites and business in an area.
+ #### Pros:
+    * no maintenances what so ever, Google takes care of everything.
+    * easy to implement.
+    * all the responsiblity falls on Google.
+    * we are developing in Javascript which is compatible for this solution.
+ 
+#### Cons:
+    * API is not flexible, we can get a list of business and review on them but not on the area.
+    * we will be dependant on the existince of the API.
+how will it work:
+[place details API] (https://developers.google.com/places/web-service/details)
+we can get a list of business using the nearby function and review of them.
 
-•	בהנחה שלא יימצא כלי מתאים, פיתוח כלי שיעבד את המידע הרב בצורה נכונה ויעילה מצריך משאבים.
 
-### 3)	API חיצוני:
-	פירוט:
+### 3.	croud sourcing:
+creating a website that the public will submit their review of location through.
+the reviews will be based on actual experiences of people.
+using existing technology we will construct a summery review for each loaction.
 
-שימוש במסד נתונים קיים ממקור חיצוני אמין כגון Google.
-	יתרונות:
+#### Pros:
+    * no need to find the information it will come to us.
+    * the information will allways be "fresh".
+    * this solution can be utilsed outside our project and can be a revenue source if done properly.
+#### Cons:
+    * maintaing a database.
+    * outside agndas can still manipulate the outcome.
+    * creating the tool to create the final review is not an easy task.
 
-•	אין תחזוקה כלל של המידע.
-
-•	קל מאוד לביצוע.
-
-•	האחריות לדיוק המידע "נופלת" על המקור החיצוני.
-
-	חסרונות:
-
-•	תלות במקור החיצוני: תשלום ותלות בהמשך קיומו של הכלי (מה אם google מפסיקים את הכלי).
-
-•	תלות בAPI שאינו גמיש.
-
-נראה שהפתרון המציאותי ביותר הוא האחרון, זאת בעקבות המשאבים הדלים שברשותנו (כסף, זמן וכוח אדם).
-
-הערה:
-אולי קיים כלי מתאים ב Azure שבמלא אנו מקבלים בחינם במסגרת הפרויקט וכך נוכל לממש את הפתרון השני
-
-## מידע עבור הפתרון השלישי:
-קישור ל API: 
-
-[place details](https://developers.google.com/places/web-service/details
-)
-
-בקישור יש הרבה מידע לגבי השימוש.
-
-המידע מועבר בצורה הנוחה לנו בעקבות מימוש האתר בJavaScript .
-
-אנו עובדים עם Json בדיוק כמו שהמידע חוזר משירות ולכן יהיה קל לשימוש.
-
-קיימים תוכנות נוספות החוזר עם המידע שרצינו, כגון "יוקר מחייה" באזור, תמונות של האזור, דירוג כללי של האזור ועוד.
-כדי לקבל את רשימת המוסדות ועסקים באזור נשתמש בשירות אחר של google בשם nearby
-
-לגבי ההערה: נצטרך לקבל עוד מידע בהרצאה של Azure שתתקיים לאחר פסח.
+it seems that the out sourcing solution is the only realistic solution for us.
