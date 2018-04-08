@@ -21,7 +21,7 @@
 - [Test Plan](https://github.com/TechnionYearlyProject/Roommates/wiki/Test-Plan)
 - [Sprint 1 Presentation](https://github.com/TechnionYearlyProject/Roommates/issues/113)
 - [Sprint 2 Presentation](https://github.com/TechnionYearlyProject/Roommates/issues/161)
-- [Final Report](https://github.com/TechnionYearlyProject/Roommates/issues/197)
+- [Roommates Report](https://github.com/TechnionYearlyProject/Roommates/issues/197)
 ### Features
 - [Notifications System](https://github.com/TechnionYearlyProject/Roommates/wiki/Notifications-System)
 - [Loctaion review](https://github.com/TechnionYearlyProject/Roommates/wiki/location-review-feature)
