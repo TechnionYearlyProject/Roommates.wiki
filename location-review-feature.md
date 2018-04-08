@@ -57,4 +57,11 @@ using existing technology we will construct a summery review for each loaction.
     * outside agndas can still manipulate the outcome.
     * creating the tool to create the final review is not an easy task.
 
-it seems that the out sourcing solution is the only realistic solution for us.
+## Final solution
+this solution was agreed upon with the client (David)
+the location review has 2 parts:
+* wirten review, extracted from public  info from the web.
+* a calculated review from our users. we will have a number of quantifiable characteristics for the users to rate.
+todo list:
+find viable sources for the first part. gov.il and ect.
+decide on characteristics for location.
