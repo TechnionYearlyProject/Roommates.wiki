@@ -18,6 +18,7 @@
 ### Documents
 - [HLD](https://github.com/TechnionYearlyProject/Roommates/wiki/HLD)
 - [Back-end-API](https://github.com/TechnionYearlyProject/Roommates/wiki/Back-end-API)
+- [location review API](https://github.com/TechnionYearlyProject/Roommates/wiki/API-for-location-review)
 - [Test Plan](https://github.com/TechnionYearlyProject/Roommates/wiki/Test-Plan)
 - [Sprint 1 Presentation](https://github.com/TechnionYearlyProject/Roommates/issues/113)
 - [Sprint 2 Presentation](https://github.com/TechnionYearlyProject/Roommates/issues/161)
