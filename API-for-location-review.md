@@ -33,8 +33,8 @@ details the API for the following struct for location review:
 ### Add street to review table
     POST /reviews
 ### Add review
-    PUT /review/:id
+    PUT /reviews/:id
 ### Get review for street
-    GET /reviews/city/street
+    GET /reviews?=[city=],[street=]...[]
 ### Edit rated review
     PATCH /reviews/city/street/userID
