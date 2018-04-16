@@ -30,8 +30,10 @@ details the API for the following struct for location review:
     }
 
 ## API
+### Add street to review table
+    POST /review
 ### Add review
-    POST /review/city/street/userID
+    PUT /review/city/street/userID
 ### Get review for street
     GET /reviews/city/street
 ### Edit rated review
