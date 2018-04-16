@@ -4,6 +4,7 @@ Back-end API document:
 routes:
 - [Registration Form #65](https://github.com/TechnionYearlyProject/Roommates/issues/65)
 - [Login Form #68](https://github.com/TechnionYearlyProject/Roommates/issues/68)
+- [Get Apartment](https://github.com/TechnionYearlyProject/Roommates/issues/278)
 - [Add Apartment Form #85](https://github.com/TechnionYearlyProject/Roommates/issues/85)
 - [Get User By ID Form #89](https://github.com/TechnionYearlyProject/Roommates/issues/89)
 - [Update User Form (self) #99](https://github.com/TechnionYearlyProject/Roommates/issues/99)
