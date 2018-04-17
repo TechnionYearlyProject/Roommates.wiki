@@ -65,3 +65,10 @@ the location review has 2 parts:
 todo list:
 find viable sources for the first part. gov.il and ect.
 decide on characteristics for location.
+
+#Actual Solution:
+we will save evry review sepretly acording to its location
+a review will consist of a rated part and free wording part that will be devided to Pros and Cons as agreed upon
+when asking for the review of a location we will calculate it using neerby reviews and display the Pros and Cons
+
+reviews will be submited through using a map to choose its location to avoid spelling changes
