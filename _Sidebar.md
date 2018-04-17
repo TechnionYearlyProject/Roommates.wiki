@@ -40,3 +40,4 @@
 
 ### Semester B
 - [#1](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-Minutes-26.3.2018)
+- [#2](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-Minutes-17.4.2018)
