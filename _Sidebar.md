@@ -23,6 +23,8 @@
 - [Sprint 1 Presentation](https://github.com/TechnionYearlyProject/Roommates/issues/113)
 - [Sprint 2 Presentation](https://github.com/TechnionYearlyProject/Roommates/issues/161)
 - [Roommates Report](https://github.com/TechnionYearlyProject/Roommates/issues/197)
+- [Working with the Sockets Server](https://github.com/TechnionYearlyProject/Roommates/wiki/Working-with-the-sockets-server)
+
 ### Features
 - [Notifications System](https://github.com/TechnionYearlyProject/Roommates/wiki/Notifications-System)
 - [Loctaion review](https://github.com/TechnionYearlyProject/Roommates/wiki/location-review-feature)
