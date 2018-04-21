@@ -13,9 +13,19 @@ Any message sent from the front-end to the server and vice-versa is consist of 2
 
 # The Flow
 1. Once the front-end wants to establish a communication channel (socket based) with the back-end it has to to initialize a Socket.IO object with the address of the sockets server and its listening port. Lets call the object - socket.
-2. The method connect() has to be invoked by the above object.
+2. The method connect() has to be invoked by the above object with the user's token as parameter.
 3. The object can send messages by the following command: socket.emit([message Type], [Message Data (in JSON format)].
 4. The object can listen to messages by the following command: socket.on([Message Type], function(msg){ });
+
+# Connecting The Sockets Server
+
+The way to establish a connection with the sockets server (i.e. steps 1+2 of the above flow) is done by the following command on the front-end:
+ 
+var socket = io.connect('[socket_server_address]:[socket_server_listening_port]', {
+  'query': 'token=' + [user_token]
+});
+
+**Now you can start to send / receive messages to / from the sockets server.**
 
 # Supported Messages
 
@@ -32,11 +42,9 @@ The socket server currently supports the following type:
                      available for each user so there is no meaning to send multiple joins of this type. Such type can be 
                      used to send notifications from the back-end to the front-end. 
 
-        **additionalParams**: the additional parameters relevant for this type are:
-                          1. _id: the id of the user (in the second phase of developing the socket server it will be 
-                                  converted to token)
+        **additionalParams**: None.
 
-        **Usage Example**: socket.emit('join', { type:1 ,_id:'5ad6433666886a17f4b3c604' })
+        **Usage Example**: socket.emit('join', {type:1})
 
 2. **Message Type**: 1 - notification message sent from the back-end to the front-end.
 
