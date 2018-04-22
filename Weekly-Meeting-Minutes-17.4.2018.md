@@ -10,6 +10,7 @@ David, Omri and Chanan.
 * Or is working on the notifaction system in the back end
 * idan is working on private messaging feature.
 * chanan is working on location review in back end.
+* Omri is working on roommate grouping algorithm
 * Daniel is adding "blocker" feature in hobbies
 
 # General:
