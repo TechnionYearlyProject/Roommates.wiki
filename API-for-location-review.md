@@ -6,10 +6,7 @@ details the API for the following struct for location review:
     id: obectID,
     street name: string,
     city: string,
-    geoLocation:{
-           latitude: real,
-           longitude: real
-                },
+    geoLocation:[number],
     rated characteristics: 
         {
              parking: real,
@@ -19,22 +16,16 @@ details the API for the following struct for location review:
              upkeep: real,
              general rating: real
          },
-    voters: [objectID, objectID], //lets us know there number 
-                                  //add will block more then one review per user
-    usersRevies: [
-          {
-                    _createdBy: ObjectID,
-                    review: string
-          }
-        ]
+    Pros: string,
+    Cons: string
     }
 
 ## API
-### Add street to review table
-    POST /reviews
 ### Add review
-    PUT /reviews/:id
+    POST /reviews
 ### Get review for street
     GET /reviews?=[city=],[street=]...[]
 ### Edit rated review
-    PATCH /reviews/city/street/userID
+    PATCH /reviews/userID
+### Get users reviews
+    GET /reviews/:userID
