@@ -29,31 +29,11 @@ var socket = io.connect('[socket_server_address]:[socket_server_listening_port]'
 
 # Supported Messages
 
-The socket server currently supports the following type:
-
 1. **Message Type**: 'join' - message sent from the front-end to the back-end.
 
-   **Data**: {type: [JOIN_TYPE], [additionalParams]}
-
-   **Description**: You can call join to subscribe the socket to a given channel. 
-   The available JOIN_TYPE are:
-     1. **JOIN_TYPE**: 1.
-        **Description**: the user ask to open a communication channel (room) available only to him. Only one room is 
-                     available for each user so there is no meaning to send multiple joins of this type. Such type can be 
-                     used to send notifications from the back-end to the front-end. 
-
-        **additionalParams**: None.
-
-        **Usage Example**: socket.emit('join', {type:1})
-
-2. **Message Type**: 1 - notification message sent from the back-end to the front-end.
-
-   **Data**: {[notification schema]}
-
-   **Description**: Type 1 is the type of notification message sent from the back-end to the front-end on top of an 
-                    existing private communication channel i.e. join with type 1 has to be called before.
-
-   **Usage Example**: the front-end can listen to notifications using the following command:
-                      socket.on('1', function(notification){...});
+   **Data**: None
+   **Description**: the user ask to open a communication channel (room) available only to him. Only one room is 
+                     available for each user so there is no meaning to send multiple joins of this type. Any notification / message relevant to the user is transmitted to that room so you must join it in order to receive messages.
+    **Usage Example**: socket.emit('join', {})
 
 
