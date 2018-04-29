@@ -1,0 +1,1 @@
+[Sockets Server Design & Implementation Details Document](https://docs.google.com/document/d/1KC1BaJr1N9xnGDPfcxxRuaPIdT_MDQfZppx17OUQfVQ/edit#heading=h.dlzhhavd93y3)
