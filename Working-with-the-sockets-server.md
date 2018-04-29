@@ -32,8 +32,10 @@ var socket = io.connect('[socket_server_address]:[socket_server_listening_port]'
 1. **Message Type**: 'join' - message sent from the front-end to the back-end.
 
    **Data**: None
+
    **Description**: the user ask to open a communication channel (room) available only to him. Only one room is 
                      available for each user so there is no meaning to send multiple joins of this type. Any notification / message relevant to the user is transmitted to that room so you must join it in order to receive messages.
-    **Usage Example**: socket.emit('join', {})
+
+   **Usage Example**: socket.emit('join', {})
 
 
