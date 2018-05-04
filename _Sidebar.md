@@ -30,6 +30,7 @@
 - [Loctaion review](https://github.com/TechnionYearlyProject/Roommates/wiki/location-review-feature)
 - [Suggest roommates group](https://github.com/TechnionYearlyProject/Roommates/wiki/Suggest-roommates-group)
 - [Sockets Server](https://github.com/TechnionYearlyProject/Roommates/wiki/Sockets-Server-Design-&-Implementation-Details-Document)
+- [Private Messaging](https://github.com/TechnionYearlyProject/Roommates/wiki/Private-Messaging-Feature)
 
 ### Weekly Meetings 
 ### Semester A
