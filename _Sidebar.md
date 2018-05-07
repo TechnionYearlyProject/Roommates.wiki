@@ -24,11 +24,11 @@
 - [Sprint 2A Presentation](https://github.com/TechnionYearlyProject/Roommates/issues/161)
 - [Roommates Report](https://github.com/TechnionYearlyProject/Roommates/issues/197)
 - [Working with the Sockets Server](https://github.com/TechnionYearlyProject/Roommates/wiki/Working-with-the-sockets-server)
-- [review cleen up design](https://github.com/TechnionYearlyProject/Roommates/wiki/design-review-cleenup-algorithem)
 
 ### Features
 - [Notifications System](https://github.com/TechnionYearlyProject/Roommates/wiki/Notifications-System)
 - [Loctaion review](https://github.com/TechnionYearlyProject/Roommates/wiki/location-review-feature)
+- [Review cleen up design](https://github.com/TechnionYearlyProject/Roommates/wiki/design-review-cleenup-algorithem)
 - [Suggest roommates group](https://github.com/TechnionYearlyProject/Roommates/wiki/Suggest-roommates-group)
 - [Sockets Server](https://github.com/TechnionYearlyProject/Roommates/wiki/Sockets-Server-Design-&-Implementation-Details-Document)
 - [Private Messaging](https://github.com/TechnionYearlyProject/Roommates/wiki/Private-Messaging-Feature)
