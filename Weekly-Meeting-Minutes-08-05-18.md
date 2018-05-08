@@ -7,12 +7,20 @@ Please carefully review the updates from this week's meeting with David.
 2. Do it on the course weekly hours.
 please follow the updates on Telegram.
 - The round-robin of team manager continues as usual. 
-- Every week, after the meeting the manager has overview the backlog and reassign the tasks for this week. If there are still tasks which are in progress, they can be reassigned or moved to any other column.
+- Every week, after the meeting the manager has overview the backlog, reassign and rank the tasks for this week. If there are still tasks which are in progress, they can be reassigned or moved to any other column. The manager may also rerank tasks in the backlog column.
+- It everyone's responsibilty to move the task assigned by the manager from "To do" to the "in progress" to the "done" columns.
 - A colum of "On hold" is added to the backlog.
 - I will continue to be the manager also next week.
 
-### Open issues and AIs for next week:
-- TODO
+### Open issues and ARs for next week:
+@OrAbramovich :
+- Back-end: Update user module with relevant functionalities for the private messaging feature. #374
+- Testing: Back-end: Create tests for the user module private messaging functionalities. #375
+@AlonTalmor
+- continue working on the notifications component. #378
+- Find out how to work with Azure and try to upload the server to it. #380
+- Fix bug in front-end where apartment is added twice. #389
+- Make the front-end fetch the updated user info on first load (if authenticated). #388
 
 ### General:
 nothing else to add.
