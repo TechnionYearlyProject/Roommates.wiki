@@ -15,17 +15,27 @@ please follow the updates on Telegram.
 ### Open issues and ARs for next week:
 @Danielohayon
 - write last week's weekly minutes. #383
+
+
 @IdanYadgar
 - Back-end: Add support for multiple owners of apartment #200
+
+
 @chananbental
 - Back-end: Add the GET review route. #276
 - Back-end: Update the PATCH review route. #385
+
+
 @omrihuller
 - Back-end: Finsih next permutation function. #322
 - Back-end: Create Group Model. #344
+
+
 @OrAbramovich :
 - Back-end: Update user module with relevant functionalities for the private messaging feature. #374
 - Testing: Back-end: Create tests for the user module private messaging functionalities. #375
+
+
 @AlonTalmor
 - continue working on the notifications component. #378
 - Find out how to work with Azure and try to upload the server to it. #380
