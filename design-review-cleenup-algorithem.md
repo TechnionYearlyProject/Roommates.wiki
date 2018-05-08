@@ -41,4 +41,4 @@ We will need to rank the reviews to get rid of the most Irrelevant reviews.
 We will show the Irrelevant reviews in the user consule as inactive as stated above.<br>
 A review will become Irrelevant after 2 years and a year later will be deleted completely.<br>
 For now we won't have a minimum due to the difficulty of the problem.<br>
-The cleenUp will accure once a day when trafic in the website is low enough
+for now the cleen up we accure on the fly as people ask for the calculated review
