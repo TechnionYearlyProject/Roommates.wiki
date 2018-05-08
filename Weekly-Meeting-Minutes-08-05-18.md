@@ -15,11 +15,11 @@ please follow the updates on Telegram.
 ### Open issues and ARs for next week:
 @Danielohayon
 - write last week's weekly minutes. #383
-
+- Find out how to work with Azure and share info with team (by writing a short document). #380
 
 @IdanYadgar
 - Back-end: Add support for multiple owners of apartment #200
-
+- Find out how to work with Azure and share info with team (by writing a short document). #380
 
 @chananbental
 - Back-end: Add the GET review route. #276
@@ -38,11 +38,10 @@ please follow the updates on Telegram.
 
 @AlonTalmor
 - continue working on the notifications component. #378
-- Find out how to work with Azure and try to upload the server to it. #380
 - Fix bug in front-end where apartment is added twice. #389
 - Make the front-end fetch the updated user info on first load (if authenticated). #388
 
-TBD
+
 
 ### General:
 nothing else to add.
