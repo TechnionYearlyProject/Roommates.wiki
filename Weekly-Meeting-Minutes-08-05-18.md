@@ -11,6 +11,8 @@ please follow the updates on Telegram.
 - It everyone's responsibilty to move the task assigned by the manager from "To do" to the "in progress" to the "done" columns.
 - A colum of "On hold" is added to the backlog.
 - I will continue to be the manager also next week.
+- Please keep checking the backlog consecutively during the week !
+![backlog](https://image.ibb.co/hgM8R7/Capture.png)
 
 ### Open issues and ARs for next week:
 @Danielohayon
