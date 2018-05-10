@@ -1,5 +1,5 @@
 Hi everyone, 
-Please carefully review the updates from this week's meeting with David.
+Please carefully review the updates of this week's meeting with David.
 
 ### Status Updates:
 - David ask to hold a meeting with all the team (together). We need to schedule the time for the meeting. There are 2 alternatives:
