@@ -57,6 +57,6 @@ Backlog:
 - Back-end: Fix bug found in POST reviews route #414
 
 ### General:
-Please do your best. Good luck all !!!!!
+Please do your best. Good luck all !!!!! 🥇 
 
 Alon.
