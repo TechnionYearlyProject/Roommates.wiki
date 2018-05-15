@@ -1,4 +1,6 @@
 Hi everyone,
+
+
 This week we had a special meeting of whole the group with David
 Attendees:
 David, Or, Idan, Chanan, Alon
@@ -14,11 +16,11 @@ please follow the bellow updates:
 - @OrAbramovich presented the need to write tests so we won't fall on coverage, since we have already dropped from ~94-95% to ~91%.
 - for the next 2 weeks, we should focus on preparations for the mid-semster-presentation. This requirement will be reflected in the tasks of the following weeks.
 - Following David request to change methodology of working with git, we have decided to do it in the following way which will serve us best:
-+ when working on a new feature, it shuold be implemented on a different branch.
-+ when the feature is ready (implemented + tested) it can be pushed to master branch.
-+ we are going to release a version on POC and on End of Semester.
-this table sums it all:
+~ when working on a new feature, it shuold be implemented on a different branch.
+~ when the feature is ready (implemented + tested) it can be pushed to master branch.
+~ we are going to release a version on POC and on End of Semester.
 
+this table sums it all:
 
 | branch | compiles | tested |
 |------|--------|-------|
@@ -55,6 +57,6 @@ Backlog:
 - Back-end: Fix bug found in POST reviews route #414
 
 ### General:
-please do your best. Good luck all !!!!!
+Please do your best. Good luck all !!!!!
 
 Alon.
