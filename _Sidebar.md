@@ -49,4 +49,5 @@
 - [#2](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-10.4.2018)
 - [#3](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-Minutes-17.4.2018)
 - [#4](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-25.4.2018)
-- [#7](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-Minutes-08-05-18)
+- [#6](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-Minutes-08-05-18)
+- [#7](https://github.com/TechnionYearlyProject/Roommates/wiki/Weekly-Meeting-Minutes-15-05-18)
