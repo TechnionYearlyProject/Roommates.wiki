@@ -1,1 +1,0 @@
-link to POC presentation: [POC](https://docs.google.com/presentation/d/1ZVgjSnBF7sF-AIgVQF04xJTBWk3bwVFQW4nGldO5tgc/edit?usp=sharing)
