@@ -28,6 +28,7 @@
 
 ### Features
 - [Notifications System](https://github.com/TechnionYearlyProject/Roommates/wiki/Notifications-System)
+- [Search notifications](https://github.com/TechnionYearlyProject/Roommates/wiki/apartment-recommendation-notification-design)
 - [Loctaion review](https://github.com/TechnionYearlyProject/Roommates/wiki/location-review-feature)
 - [Review cleen up design](https://github.com/TechnionYearlyProject/Roommates/wiki/design-review-cleenup-algorithem)
 - [Suggest roommates group](https://github.com/TechnionYearlyProject/Roommates/wiki/Suggest-roommates-group)
