@@ -19,7 +19,7 @@ When a user searchs for an apartment he might be an hour too early, his dream ap
 ### Back End:
     1. new model of search:
         fields:
-        * we need to save the searchs parameters
+        * we need to save the searchs parameters: location, price range, number of rooms, basically all info used in searchs
         * searching user - who to send to.
         * search time - to know when it is out of date.
     2. Add notification process to apartment adding route.
