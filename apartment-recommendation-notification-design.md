@@ -40,3 +40,25 @@ have one variable that saves all users devided by searches, acoording to picture
 ### Front End:<br>
    stayes the same as in the first design.
 
+## Designs Analysis:
+### Save searches:
+**Pros:**
+1. Same flow as the rest of the project. one design flow helps better understand the project.
+2. Easy to add new search parameters, we can change the model and after 2 days all the out of date search will get deleted. or we can temporeraly save new searches in a temporary collection and for 2 days check both collections and after that delete all old searches.
+3. we can easily find a users searches.
+
+**Cons:**
+1. needs a lot of memory space. each search needs its own entity.
+2. need to search through all the searches O(#users) time.
+
+### Save searchers:
+**Pros:**
+1. easy to find searchers, just look in the right path and the rest to find a smaller number of users in O(1) time then find the right users.
+2. tree design, very intuative. all of computer science stands on this. ;)
+
+**Cons:**
+1. Hard to add new search parameters. change the whole structure. move all users. might need a whole redesign.
+
+## final decision:
+first option!
+
