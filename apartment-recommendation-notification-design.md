@@ -17,20 +17,21 @@ When a user searchs for an apartment he might be an hour too early, his dream ap
 
 ## The Design, option 1:
 ### Back End:
-    1. new model of search:
-        fields:
-        * we need to save the searchs parameters: location, price range, number of rooms, basically all info used in searchs
-        * searching user - who to send to.
-        * search time - to know when it is out of date.
-    2. Add notification process to apartment adding route.
+1. new model of search:
+        fields:<br>
+        a. we need to save the searchs parameters: location, price range, number of rooms, basically all info used in searchs <br>
+        b. searching user - who to send to.<br>
+        c. search time - to know when it is out of date.<br>
+ [model design in comments of issue #355](https://github.com/TechnionYearlyProject/Roommates/issues/335)
+2. Add notification process to apartment adding route.
 
 ### Front End:
-    1. Add the checkbox to the search area.
-    2. Add search tab to user profile.
-    3. in sent mail add ability to turn of spesific search for notifiction as well as a link to the new apartment.
+1. Add the checkbox to the search area.
+2. Add search tab to user profile.
+3. in sent mail add ability to turn of spesific search for notifiction as well as a link to the new apartment.
 
 ## The Design, option 2:
-### Back End: (due to gitHub wiki limitation this part looks different from the previous part)
+### Back End:
 1. one entity to rull them all!:
 have one variable that saves all users devided by searches, acoording to picture in the issue [#335](https://github.com/TechnionYearlyProject/Roommates/issues/335)<br>
 2. once we finish adding the new apartment to the system we use its parametrs to find the people that made the closest search to this aprtment and notify them. we will start with the county, city and road of the apartment and continue the same way.<br>
