@@ -15,7 +15,7 @@ When a user searchs for an apartment he might be an hour too early, his dream ap
 7. Q: Should we send notification if an apartments data changes?<br>
    A: No, we might send the same people many notifications about the same apartment.
 
-## The Desgin:
+## The Design, option 1:
 ### Back End:
     1. new model of search:
         fields:
@@ -28,3 +28,15 @@ When a user searchs for an apartment he might be an hour too early, his dream ap
     1. Add the checkbox to the search area.
     2. Add search tab to user profile.
     3. in sent mail add ability to turn of spesific search for notifiction as well as a link to the new apartment.
+
+## The Design, option 2:
+### Back End: (due to gitHub wiki limitation this part looks different from the previous part)
+1. one entity to rull them all!:
+have one variable that saves all users devided by searches, acoording to picture in the issue [#335](https://github.com/TechnionYearlyProject/Roommates/issues/335)<br>
+2.once we finish adding the new apartment to the system we use its parametrs to find the people that made the closest search to this aprtment and notify them. we will start with the county, city and road of the apartment and continue the same way.<br>
+3. when we look for the users we will check there time of search and delete all the old ones.<br>
+4. every search we will save, will enter the user into the search entety into the appropriate route.<br>
+
+### Front End:<br>
+   stayes the same as in the first design.
+
