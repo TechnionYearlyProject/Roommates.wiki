@@ -24,6 +24,7 @@
 - [Sprint 2A Presentation](https://github.com/TechnionYearlyProject/Roommates/issues/161)
 - [Roommates Report](https://github.com/TechnionYearlyProject/Roommates/issues/197)
 - [Working with the Sockets Server](https://github.com/TechnionYearlyProject/Roommates/wiki/Working-with-the-sockets-server)
+- [Close The Deal Flow Definition](https://github.com/TechnionYearlyProject/Roommates/wiki/Close-The-Deal-Flow-Definition)
 - [Sprint 1B Presentation](https://github.com/TechnionYearlyProject/Roommates/issues/449)
 
 ### Features
