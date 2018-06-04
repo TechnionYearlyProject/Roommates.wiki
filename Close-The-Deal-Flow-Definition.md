@@ -36,4 +36,4 @@ We transfer the money to the owner, close the apartment page and refund all the 
 
 
 ## Visual Description (Diagram)
-![](https://imgur.com/a/WeJpwUc)
+![image](https://i.imgur.com/Mn07hyS.png)
