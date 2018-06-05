@@ -26,6 +26,7 @@
 - [Working with the Sockets Server](https://github.com/TechnionYearlyProject/Roommates/wiki/Working-with-the-sockets-server)
 - [Close The Deal Flow Definition](https://github.com/TechnionYearlyProject/Roommates/wiki/Close-The-Deal-Flow-Definition)
 - [Sprint 1B Presentation](https://github.com/TechnionYearlyProject/Roommates/issues/449)
+- [Project Poster](https://github.com/TechnionYearlyProject/Roommates/wiki/Project-Poster)
 
 ### Features
 - [Notifications System](https://github.com/TechnionYearlyProject/Roommates/wiki/Notifications-System)
