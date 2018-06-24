@@ -30,6 +30,7 @@
 - [Back end Components Diagram](https://github.com/TechnionYearlyProject/Roommates/wiki/Back-end-Components-Diagram)
 - [Use Cases Diagram](https://github.com/TechnionYearlyProject/Roommates/wiki/Use-Cases-Diagram)
 - [Deployment Diagram] (https://github.com/TechnionYearlyProject/Roommates/wiki/Deployment-Diagram)
+- [Azure Deployment Diagram] (https://github.com/TechnionYearlyProject/Roommates/wiki/Azure-Deployment-Diagram)
 
 
 ### Features
