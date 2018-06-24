@@ -44,6 +44,9 @@
 - [Sockets Server](https://github.com/TechnionYearlyProject/Roommates/wiki/Sockets-Server-Design-&-Implementation-Details-Document)
 - [Private Messaging](https://github.com/TechnionYearlyProject/Roommates/wiki/Private-Messaging-Feature)
 
+### User Manual:
+- [Group Feature](https://github.com/TechnionYearlyProject/Roommates/wiki/how-to-use-group-feature)
+
 
 ### Weekly Meetings 
 ### Semester A
