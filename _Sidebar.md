@@ -28,6 +28,9 @@
 - [Sprint 1B Presentation](https://github.com/TechnionYearlyProject/Roommates/issues/449)
 - [Project Poster](https://github.com/TechnionYearlyProject/Roommates/wiki/Project-Poster)
 - [Back end Components Diagram](https://github.com/TechnionYearlyProject/Roommates/wiki/Back-end-Components-Diagram)
+- [Use Cases Diagram](https://github.com/TechnionYearlyProject/Roommates/wiki/Use-Cases-Diagram)
+
+
 
 ### Features
 - [Notifications System](https://github.com/TechnionYearlyProject/Roommates/wiki/Notifications-System)
@@ -37,6 +40,7 @@
 - [Suggest roommates group](https://github.com/TechnionYearlyProject/Roommates/wiki/Suggest-roommates-group)
 - [Sockets Server](https://github.com/TechnionYearlyProject/Roommates/wiki/Sockets-Server-Design-&-Implementation-Details-Document)
 - [Private Messaging](https://github.com/TechnionYearlyProject/Roommates/wiki/Private-Messaging-Feature)
+
 
 ### Weekly Meetings 
 ### Semester A
