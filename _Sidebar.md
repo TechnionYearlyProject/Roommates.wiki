@@ -1,3 +1,6 @@
+### User Manual:
+- [User Manual](https://github.com/TechnionYearlyProject/Roommates/issues/603)
+
 ### Roommates Guides
 - [Conneting to mLab](https://github.com/TechnionYearlyProject/Roommates/wiki/Connecting-to-mLab)
 - [Connecting to Heroku](https://github.com/TechnionYearlyProject/Roommates/wiki/Connecting-to-Heroku)
@@ -44,8 +47,7 @@
 - [Sockets Server](https://github.com/TechnionYearlyProject/Roommates/wiki/Sockets-Server-Design-&-Implementation-Details-Document)
 - [Private Messaging](https://github.com/TechnionYearlyProject/Roommates/wiki/Private-Messaging-Feature)
 
-### User Manual:
-- [Group Feature](https://github.com/TechnionYearlyProject/Roommates/wiki/how-to-use-group-feature)
+
 
 
 ### Weekly Meetings 
