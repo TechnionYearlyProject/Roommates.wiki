@@ -1,3 +1,5 @@
-This is the user manual. Please keep with the conventions. Use as headlines the "Headline 1" to keep the table of contents automatically updating. 
+This is the user manual. 
+Everything you need to know to use ROOMMATES.com and find the perfect apartment with the best roommates for you
+
 
 The manual is at: #603
