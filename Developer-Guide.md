@@ -5,7 +5,7 @@ edited by @alonttal.
 Welcome aboard!
 
 ## Prerequisites
-1. Node.js.
+1. Node.js (version 8.9.1)
 2. Mongodb (version 3.4).
 3. Git client.
 4. Github account.
