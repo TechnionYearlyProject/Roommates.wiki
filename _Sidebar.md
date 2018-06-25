@@ -36,6 +36,7 @@
 - [Use Cases Diagram](https://github.com/TechnionYearlyProject/Roommates/wiki/Use-Cases-Diagram)
 - [Deployment Diagram](https://github.com/TechnionYearlyProject/Roommates/wiki/Deployment-Diagram)
 - [Azure Deployment Diagram](https://github.com/TechnionYearlyProject/Roommates/wiki/Azure-Deployment-Diagram)
+- [Business Flow](https://github.com/TechnionYearlyProject/Roommates/issues/656)
 
 
 ### Features
